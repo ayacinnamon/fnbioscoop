@@ -123,7 +123,7 @@ git clone https://github.com/ayacinnamon/fnbioscoop.git
 > APK debug tersedia di [Releases](../../releases/latest)
 
 Atau coba langsung di browser (tanpa install) via **Appetize.io**:  
-_(Upload APK ke [appetize.io](https://appetize.io) dan tempel link di sini)_
+[Coba Langsung di Browser](https://appetize.io/app/b_k3azqqgsnbwi3kgmtovulb5zgu)
 
 ---
 
